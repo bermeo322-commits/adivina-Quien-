@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+
+  <!-- 🔑 CLAVE PARA QUE FUNCIONE EN CELULAR -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Adivina Quién</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🏁 PANTALLA DE INICIO -->
+  <div id="pantalla-inicio">
+    <h1>Adivina Quién</h1>
+
+    <!-- 🎬 SELECTOR DE SERIE -->
+    
+    
+    <h2>Elige una serie</h2>
+
+    <button onclick="elegirSerie('shadowhunters')">
+      Shadowhunters
+    </button>
+
+    <button onclick="elegirSerie('avatar')">
+      Avatar
+    </button>
+
+    <hr />
+
+    <h2>¿Quién está jugando?</h2>
+    <button onclick="elegirJugador('A')">Jugador A</button>
+    <button onclick="elegirJugador('B')">Jugador B</button>
+  </div>
+
+  <!-- 🎮 JUEGO -->
+  <div id="juego" style="display:none;">
+    <h2 id="jugador-actual"></h2>
+
+    <!-- 👤 PERSONAJE SECRETO -->
+    <div id="personaje-secreto">
+      <p>Este es tu personaje</p>
+      <img id="imagen-secreta" alt="Personaje secreto" />
+      <p id="nombre-secreto"></p>
+    </div>
+
+    <!-- 🔄 REINICIAR -->
+    <button id="reiniciar">Reiniciar partida</button>
+
+    <!-- 🔙 VOLVER A INICIO -->
+    <button id="volver-inicio">Volver a inicio</button>
+
+    <!-- 🧩 TABLERO -->
+    <div id="tablero"></div>
+  </div>
+
+  <!-- 📜 SCRIPTS -->
+  <script src="personajes.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
